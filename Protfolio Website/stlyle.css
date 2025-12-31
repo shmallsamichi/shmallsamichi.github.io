@@ -1,0 +1,306 @@
+/* This is the external CSS file. It controls how the website looks.
+   Comments like this explain what each part does. You can change values (like colors or sizes) to customize. */
+
+/* Reset: Makes sure all browsers start with the same basic styles */
+* {
+    margin: 0;
+    /* Removes default margins */
+    padding: 0;
+    /* Removes default padding */
+    box-sizing: border-box;
+    /* Makes sizing easier */
+}
+
+/* Body: Sets the overall font and colors for the whole page */
+body {
+    font-family: Arial, sans-serif;
+    /* Simple font. Change to 'Times New Roman' if you prefer */
+    line-height: 1.6;
+    /* Spacing between lines of text */
+    color: #2F2F2F;
+    /* Soft black text color */
+    background-color: #FFF;
+    /* White background */
+}
+
+/* Container: A class to center content and limit width on big screens */
+.container {
+    max-width: 1200px;
+    /* Max width of content area */
+    margin: 0 auto;
+    /* Centers the container */
+    padding: 0 10px;
+    /* Adds space on left and right */
+}
+
+/* Header: Top bar with name and menu */
+header {
+    background-color: #FFDAB9;
+    /* Light orange background */
+    padding: 20px 0;
+    /* Space inside the header */
+    border-bottom: 2px solid #2F2F2F;
+    /* Soft black border at bottom */
+}
+
+header .container {
+    display: flex;
+    /* Uses Flexbox to align items */
+    justify-content: space-between;
+    /* Puts name on left, menu on right */
+    align-items: center;
+    /* Centers items vertically */
+    flex-wrap: wrap;
+    /* Allows wrapping on small screens */
+}
+
+header h1 {
+    color: #2F2F2F;
+    /* Soft black text for the title */
+}
+
+/* Navigation menu */
+nav ul {
+    display: flex;
+    /* Flexbox for menu items */
+    list-style: none;
+    /* Removes bullet points */
+    gap: 20px;
+    /* Space between menu links */
+}
+
+nav a {
+    color: #2F2F2F;
+    /* Soft black link color */
+    text-decoration: none;
+    /* Removes underline */
+    font-weight: bold;
+    /* Makes text bold */
+}
+
+nav a:hover {
+    color: #FFA500;
+    /* Deeper orange when hovering over links */
+}
+
+.containerA {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    max-width: 1200px;
+    /* Max width of content area */
+    margin: 0 auto;
+    /* Centers the container */
+    padding: 0 10px;
+    /* Adds space on left and right */
+}
+
+.hero h1 {
+    text-align: center;
+}
+
+/* Hero section: Big intro area */
+.hero {
+    background-color: #2F2F2F;
+    /* Soft black background */
+    color: #FFDAB9;
+    /* Light orange text */
+    padding: 60px 0;
+    /* Lots of space inside */
+
+    /* Centers the text */
+}
+
+.hero h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    /* Space below the heading */
+}
+
+
+.hero #edu {
+    text-align: left;
+}
+
+.hero #EVSU {
+    margin-left: 20vw;
+}
+
+.hero .educ1 {
+    flex-wrap: wrap;
+}
+
+/* About section: Your bio */
+.gallery {
+    padding: 40px 0;
+    /* Space inside */
+    background-color: #FFF;
+    /* White background */
+}
+
+.gallery h2 {
+    text-align: center;
+    /* Centers the heading */
+    margin-bottom: 20px;
+    /* Space below */
+    color: #2F2F2F;
+    /* Soft black text */
+}
+
+.image {
+    display: flex;
+    gap: 5px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.image img {
+    align-items: center;
+    height: 400px;
+    width: 250px;
+}
+
+
+/* Portfolio section: Shows your projects */
+.portfolio {
+    padding: 40px 0;
+    /* Space inside */
+    background-color: #FFDAB9;
+    /* Light orange background */
+}
+
+.portfolio h2 {
+    text-align: center;
+    /* Centers the heading */
+    margin-bottom: 30px;
+    /* Space below */
+    color: #2F2F2F;
+    /* Soft black text */
+}
+
+.project-container {
+    display: flex;
+    /* Flexbox to arrange project cards */
+    justify-content: space-around;
+    /* Spaces cards evenly */
+    flex-wrap: wrap;
+    /* Wraps cards to new rows on small screens */
+    gap: 20px;
+    /* Space between cards */
+}
+
+.project-card {
+    background-color: #FFF;
+    /* White background for cards */
+    border: 1px solid #2F2F2F;
+    /* Soft black border */
+    border-radius: 8px;
+    /* Rounded corners */
+    padding: 20px;
+    /* Space inside cards */
+    width: 300px;
+    /* Fixed width for cards */
+    text-align: center;
+    /* Centers text in cards */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* Subtle shadow */
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+    /* Space below title */
+    color: #2F2F2F;
+    /* Soft black text */
+}
+
+.thumbnail {
+    height: 15vh;
+    width: 30vh;
+}
+
+.btn {
+    display: inline-block;
+    /* Makes the link look like a button */
+    background-color: #2F2F2F;
+    /* Soft black background */
+    color: #FFDAB9;
+    /* Light orange text */
+    padding: 10px 20px;
+    /* Space inside button */
+    text-decoration: none;
+    /* Removes underline */
+    border-radius: 5px;
+    /* Rounded corners */
+    margin-top: 10px;
+    /* Space above button */
+}
+
+.btn:hover {
+    background-color: #FFA500;
+    /* Deeper orange on hover */
+}
+
+/* Contact section: Your contact info */
+.contact {
+    padding: 40px 0;
+    /* Space inside */
+    background-color: #FFF;
+    /* White background */
+    text-align: center;
+    /* Centers everything */
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+    /* Space below heading */
+    color: #2F2F2F;
+    /* Soft black text */
+}
+
+.contact p {
+    margin-bottom: 10px;
+    /* Space between paragraphs */
+}
+
+.contact a {
+    color: #FFA500;
+    /* Orange link color */
+}
+
+/* Footer: Bottom of the page */
+footer {
+    background-color: #2F2F2F;
+    /* Soft black background */
+    color: #FFDAB9;
+    /* Light orange text */
+    text-align: center;
+    /* Centers text */
+    padding: 20px 0;
+    /* Space inside */
+}
+
+/* Responsive: Makes the site work on phones and tablets */
+@media (max-width: 768px) {
+
+    /* Applies when screen is 768px or smaller */
+    header .container {
+        flex-direction: column;
+        /* Stacks name and menu vertically */
+        text-align: center;
+        /* Centers text */
+    }
+
+    nav ul {
+        margin-top: 10px;
+        /* Adds space above menu */
+        justify-content: center;
+        /* Centers menu items */
+    }
+
+    .project-container {
+        flex-direction: column;
+        /* Stacks project cards vertically */
+        align-items: center;
+        /* Centers cards */
+    }
+}
